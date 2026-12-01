@@ -21,8 +21,8 @@ Simón es un pastillero con ESP32 para Luis, de 57 años, que toma una pastilla 
 ## Estructura del repositorio
 
 ```
-├── firmware/         Firmware del ESP32 (Arduino / C++)
-├── apps_script/      Google Apps Script: ETL + EDA y análisis con Gemini
+├── firmware/         Firmware del ESP32 (Arduino / C++): pastillero.ino y config.example.h
+├── apps_script/      Google Apps Script: ETL + EDA y análisis con Gemini (Code.gs pendiente)
 ├── wokwi/            Simulación del circuito en Wokwi (mismos pines que el prototipo)
 └── docs/
     ├── index.html                              Presentación (HTML, un solo archivo)
@@ -57,6 +57,7 @@ Simón es un pastillero con ESP32 para Luis, de 57 años, que toma una pastilla 
 
 | Propiedad | Para qué |
 |---|---|
+| `TOKEN` | El mismo de `config.h`; valida los envíos del ESP32 |
 | `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID` | Avisos y anomalías por Telegram |
 | `GEMINI_API_KEY` | Análisis diario con Gemini (Google AI Studio) |
 

@@ -1,0 +1,13 @@
+# Configuración privada del firmware
+config.h
+firmware/**/config.h
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
+
+# Datos personales de salud: no se suben
+*.xlsx
+*.csv

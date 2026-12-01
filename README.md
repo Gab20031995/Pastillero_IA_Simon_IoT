@@ -65,15 +65,6 @@ Luego ejecuta una vez `instalarActivadoresETL` (ETL cada hora, EDA a las 21:00) 
 
 **Wokwi:** instrucciones en `wokwi/README.md`. Como Wokwi no trae la ST7735 ni el sensor Hall, la simulación usa una ILI9341 y un interruptor deslizante.
 
-## Presentación en HTML
-
-`docs/index.html` es la presentación de 10 minutos en un solo archivo, con el video y las fotos incluidos, así que funciona sin internet: descárgala y ábrela en Chrome.
-
-- Flechas o barra espaciadora para avanzar; **F** para pantalla completa.
-- Simón acompaña todas las diapositivas con sus ojos en video; un clic sobre él los pausa.
-
-**Para verla en línea con GitHub Pages:** *Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, carpeta `/docs` → Save*. En uno o dos minutos queda en https://gab20031995.github.io/Pastillero_IA_Simon_IoT/.
-
 ## Resultados del piloto (19–30 nov 2026)
 
 - 12 días evaluables, 668 eventos limpios, disponibilidad media del 99.6 %.

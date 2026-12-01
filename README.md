@@ -4,7 +4,7 @@ Proyecto final del curso **Interacción Persona-Máquina** · Gabriel Corrales M
 
 Simón es un pastillero con ESP32 para Luis, de 57 años, que toma una pastilla diaria para la tiroides en ayunas y vive lejos de sus hijos. **Abrir la tapa ya es el registro**: Luis no tiene que marcar nada en una app. Si no toma la pastilla, Simón escala el aviso: LED rojo, a los 15 minutos el buzzer, a los 30 un mensaje de Telegram a los hijos y a las 2 horas la dosis queda como omitida. Después de la toma marca el ayuno (LED naranja) y avisa cuándo puede desayunar (LED verde).
 
-**Presentación:** https://gab20031995.github.io/Pastillero_IA_Simon_IoT/ (se activa con GitHub Pages; ver abajo).
+**Presentación:** https://gab20031995.github.io/Pastillero_IA_Simon_IoT/
 
 ![Arquitectura de Simón](docs/arquitectura.png)
 
